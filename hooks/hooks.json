@@ -1,0 +1,14 @@
+{
+  "description": "privacy-ultra: local checks for secrets and personal identifiers",
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/privacy_guard.py\"", "timeout": 10 }] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Read|Grep|Bash|PowerShell|WebFetch|WebSearch|mcp__.*", "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/privacy_guard.py\"", "timeout": 10 }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "Read|Grep|Bash|PowerShell|WebFetch|mcp__.*", "hooks": [{ "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/privacy_guard.py\"", "timeout": 20 }] }
+    ]
+  }
+}

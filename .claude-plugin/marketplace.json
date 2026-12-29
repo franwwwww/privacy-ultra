@@ -1,0 +1,14 @@
+{
+  "name": "privacy-ultra",
+  "description": "Claude skill and plugin for private conversations: placeholders for personal data, approval before anything goes to third parties, and a local guard that blocks secrets, cards, IBANs and IDs.",
+  "owner": {
+    "name": "franwwwww"
+  },
+  "plugins": [
+    {
+      "name": "privacy-ultra",
+      "source": "./",
+      "description": "Claude skill and plugin for private conversations: placeholders for personal data, approval before anything goes to third parties, and a local guard that blocks secrets, cards, IBANs and IDs."
+    }
+  ]
+}

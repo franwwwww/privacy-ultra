@@ -1,0 +1,18 @@
+{
+  "name": "privacy-ultra",
+  "version": "1.0.0",
+  "description": "Claude skill and plugin for private conversations: placeholders for personal data, approval before anything goes to third parties, and a local guard that blocks secrets, cards, IBANs and IDs.",
+  "author": {
+    "name": "franwwwww"
+  },
+  "homepage": "https://github.com/franwwwww/privacy-ultra",
+  "repository": "https://github.com/franwwwww/privacy-ultra",
+  "license": "MIT",
+  "keywords": [
+    "claude-skills",
+    "agent-skills",
+    "privacy",
+    "pii",
+    "redaction"
+  ]
+}
